@@ -195,18 +195,6 @@
       "datum": "2026-07-19"
     },
     {
-      "id": "voorbeeld-09",
-      "type": "video",
-      "titel": "De niesende babypanda 🤧",
-      "tekst": "Dit is een van de beroemdste dierenvideo's ooit. Kijk hoe de mama panda schrikt!",
-      "dieren": [
-        "panda"
-      ],
-      "afbeelding": "",
-      "video": "https://www.youtube.com/watch?v=FzRH3iTQPrk",
-      "datum": "2026-07-18"
-    },
-    {
       "id": "voorbeeld-10",
       "type": "weetje",
       "titel": "De neus van een hond is uniek",
