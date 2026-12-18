@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "mxt16hpr",
+      "type": "weetje",
+      "titel": "Tijgers",
+      "tekst": "Ze sluipen naar hun prooi en dan pakken ze hun prooi.",
+      "dieren": [
+        "tijgers"
+      ],
+      "afbeelding": "",
+      "video": "",
+      "datum": "2026-12-18"
+    },
+    {
       "id": "mxrw9p9c",
       "type": "nieuws",
       "titel": "ge fopt",
